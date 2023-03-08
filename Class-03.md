@@ -14,9 +14,6 @@ Network segmentation is crucial because it limits the impact of security inciden
 
 Virtual Local Area Networks (VLANs) segment networks virtually, preventing different VLANs from communicating with each other unless explicitly defined. Trunking allows different VLANs in different switches to connect to each other, enabling communication between them.
 
-## Analogy
-
-Network segmentation is similar to how a restaurant manager separates the kitchen, dining area, and bar to ensure smooth operations. Each area has its own staff, equipment, and rules, and combining them would lead to chaos. Just like a restaurant manager keeping an eye on each area, network administrators must monitor each network segment to ensure they operate efficiently.
 
 ### Links Provided:
 
