@@ -13,7 +13,11 @@ Efficient and reliable network communication relies heavily on effective routing
 Computer networks can be structured in a variety of topologies, including bus, ring, star, and mesh, each with its own benefits and drawbacks.
 Understanding network topologies is essential for adapting to changing circumstances and choosing the best topology for a given situation.
 
+## Routing Tables
+
 To ensure efficient routing, routers use routing tables that store information about the best routes for network traffic. Routing tables only need to identify the next hop or intermediate router on the path, not the entire route. Dynamic routing protocols simplify routing tables by enabling routers to share information about network topology and select the best route based on this information.
+
+## Network switching
 
 Network switching involves forwarding traffic based on destination MAC addresses. Network switches maintain MAC address tables that link MAC addresses to specific interfaces, allowing them to direct traffic efficiently. The ARP protocol is used to obtain MAC addresses on an IPv4 network.
 
