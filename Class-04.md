@@ -8,7 +8,7 @@ Routers are responsible for routing traffic between different networks, and when
 
 The router then uses the routing table to choose the best path to the destination, selecting the next intermediate router or hop on the path.
 
-Efficient and reliable network communication relies heavily on effective routing. By reducing latency, packet loss, and congestion, effective routing can improve network performance, while also enhancing network security by directing traffic through firewalls and other security devices.
+## Network Topologies
 
 Computer networks can be structured in a variety of topologies, including bus, ring, star, and mesh, each with its own benefits and drawbacks.
 Understanding network topologies is essential for adapting to changing circumstances and choosing the best topology for a given situation.
