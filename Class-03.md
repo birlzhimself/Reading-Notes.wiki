@@ -10,10 +10,6 @@ Network Segmentation Importance
 
 Network segmentation is crucial because it limits the impact of security incidents, controls the spread of malware, minimizes network downtime, and enhances network performance. Some industry regulations and standards require network segmentation to ensure the protection of sensitive data and mitigate the risks of possible cyber threats.
 
-## Classful Subnetting
-
-Classful addressing divides the IPv4 address space into five IP address classes (A, B, C, D, and E), with each class serving a different purpose. Class A, B, and C networks are used for network hosts, while class D networks are reserved for multicasting, and class E is reserved for future use.
-
 ## VLANs and Trunking
 
 Virtual Local Area Networks (VLANs) segment networks virtually, preventing different VLANs from communicating with each other unless explicitly defined. Trunking allows different VLANs in different switches to connect to each other, enabling communication between them.
