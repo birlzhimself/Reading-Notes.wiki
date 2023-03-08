@@ -6,7 +6,7 @@
 
 Network segmentation works by creating individual domains with their own set of security policies and access controls. This approach helps limit the spread of malicious traffic and reduces the risk of a single point of failure. It also increases network performance by allowing administrators to secure and manage the network infrastructure more effectively.
 
-Network Segmentation Importance
+## Network Segmentation Importance
 
 Network segmentation is crucial because it limits the impact of security incidents, controls the spread of malware, minimizes network downtime, and enhances network performance. Some industry regulations and standards require network segmentation to ensure the protection of sensitive data and mitigate the risks of possible cyber threats.
 
