@@ -26,10 +26,15 @@ Network switching involves forwarding traffic based on destination MAC addresses
 
 ### Links provided:
 
-https://www.nakivo.com/blog/virtualbox-network-setting-guide/
+### Reading
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-topologies-5/
+[VirtualBox Network Settings Guide](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/routing-technologies-n10-008/
+### Videos
+[Network Topologies](https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-topologies-5/)
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/n10-008-dynamic-routing/
+[Routing Technologies](https://www.professormesser.com/network-plus/n10-008/n10-008-video/routing-technologies-n10-008/)
+
+[Dynamic Routing](https://www.professormesser.com/network-plus/n10-008/n10-008-video/n10-008-dynamic-routing/)
+
+[Network Switching Overview](https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-switching-overview-n10-008/)
