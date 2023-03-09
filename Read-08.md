@@ -1,6 +1,7 @@
 # Class 08
 
 ##  AAA Framework:
+
 The AAA framework stands for Authentication, Authorization, and Accounting. It is a security model used to control access to resources and services in a networked environment.
 
 Authentication: This refers to the process of verifying the identity of a user or device trying to access a system or network. This can be done through a variety of methods such as passwords, biometrics, or security tokens.
@@ -35,12 +36,17 @@ By using a defense in depth approach, organizations can improve their overall se
 
 ### Links Provided
 
-https://wiki.freeradius.org/guide/Concepts
+### Reading:
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/authentication-methods-n10-008/
+[Computer Network | AAA (Authentication, Authorization and Accounting)](https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/)
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/defense-in-depth-n10-008/
+[RADIUS Concepts](https://wiki.freeradius.org/guide/Concepts)
 
-https://www.professormesser.com/security-plus/sy0-401/radius-and-tacacs-2/
+### Videos
+[Authentication Methods](https://www.professormesser.com/network-plus/n10-008/n10-008-video/authentication-methods-n10-008/)
 
-https://www.professormesser.com/security-plus/sy0-401/kerberos-2/
+[Defense in Depth](https://www.professormesser.com/network-plus/n10-008/n10-008-video/defense-in-depth-n10-008/)
+
+[RADIUS and TACACS](https://www.professormesser.com/security-plus/sy0-401/radius-and-tacacs-2/)
+
+[Kerberos](https://www.professormesser.com/security-plus/sy0-401/kerberos-2/)
