@@ -20,6 +20,8 @@ Overall, the choice between SPAN and TAP depends on your specific requirements a
 
 ### Links Provided:
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/logs-and-monitoring-n10-008/
+## Reading
+[How to capture network traffic? SPAN vs TAP](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
 
-https://accedian.com/blog/capture-network-traffic-span-vs-tap/
+## Videos
+[Logs and Monitoring](https://www.professormesser.com/network-plus/n10-008/n10-008-video/logs-and-monitoring-n10-008/)
