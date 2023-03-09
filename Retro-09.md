@@ -12,6 +12,10 @@ Logs and Monitoring are essential components of any IT environment. Logs provide
 ## How to capture network traffic? SPAN vs TAP
 There are two main methods for capturing network traffic: SPAN (Switched Port Analyzer) and TAP (Test Access Point).
 
+![image](https://user-images.githubusercontent.com/122793759/224134884-49782f1f-6cfb-4d7a-95ef-d4a174e95cbd.png)
+
+![image](https://user-images.githubusercontent.com/122793759/224134918-0c6cd86c-6ce3-4733-834d-bb1dd944e061.png)
+
 SPAN involves configuring a switch to mirror traffic from one or more ports to a designated monitoring port. This allows you to capture network traffic without disrupting the flow of data. SPAN is often used for monitoring and troubleshooting purposes, as it allows you to analyse traffic without affecting production traffic.
 
 TAP involves physically tapping into the network to capture traffic. A TAP device sits between two network devices and copies traffic as it passes through. TAP is often used for security and compliance purposes, as it provides an unobtrusive way to monitor traffic and ensure that all data is being captured. However, TAP devices can be expensive and require more setup time than SPAN.
