@@ -1,6 +1,6 @@
 # Class 10
 
-[CSP:](https://aws.amazon.com/free/compute/?trk=4c8e66ce-d60a-4c7a-8c62-8be7d9957c71&sc_channel=ps&s_kwcid=AL!4422!3!638305120002!p!!g!!cloud%20service&ef_id=Cj0KCQiApKagBhC1ARIsAFc7Mc4QJcNZi9f91QOTcTIwripgf-_vtfqQQhKihyopv7u5GEYSp9J6Z0UaAjwKEALw_wcB:G:s&s_kwcid=AL!4422!3!638305120002!p!!g!!cloud%20service)
+## [CSP:](https://aws.amazon.com/free/compute/?trk=4c8e66ce-d60a-4c7a-8c62-8be7d9957c71&sc_channel=ps&s_kwcid=AL!4422!3!638305120002!p!!g!!cloud%20service&ef_id=Cj0KCQiApKagBhC1ARIsAFc7Mc4QJcNZi9f91QOTcTIwripgf-_vtfqQQhKihyopv7u5GEYSp9J6Z0UaAjwKEALw_wcB:G:s&s_kwcid=AL!4422!3!638305120002!p!!g!!cloud%20service)
 CSP stands for Cloud Service Provider. A cloud service provider is a company that provides cloud computing services, which enable businesses to access on-demand computing resources such as servers, storage, applications, and more, without having to maintain their own infrastructure. Examples of CSPs include Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform, and many more.
 
 ## [AWS:](https://aws.amazon.com/free/?trk=d5254134-67ca-4a35-91cc-77868c97eedd&sc_channel=ps&s_kwcid=AL!4422!3!433803620858!e!!g!!aws&ef_id=Cj0KCQiApKagBhC1ARIsAFc7Mc4mcH1vsBQHGfJbcCNA_a8RkJqx4lFJPCmgncRv9tHcSAWeUTuxgC0aAnhFEALw_wcB:G:s&s_kwcid=AL!4422!3!433803620858!e!!g!!aws&all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all)
