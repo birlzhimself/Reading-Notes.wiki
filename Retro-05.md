@@ -25,3 +25,11 @@ Remote Access VPN: Allows individual users to connect securely to a private netw
 Site-to-Site VPN: Connects two or more private networks together over the internet, allowing them to communicate securely with each other.
 Hybrid VPN: Combines elements of both remote access and site-to-site VPNs, allowing remote users to securely access resources on a private network while also connecting multiple private networks together.
 Remote Access VPNs are typically used by individual users, while Site-to-Site VPNs are used by businesses to connect multiple networks together. Hybrid VPNs offer the flexibility to support both use cases.
+
+### Links provided:
+
+https://www.professormesser.com/network-plus/n10-008/n10-008-video/remote-access-n10-008/
+
+https://www.professormesser.com/network-plus/n10-008/n10-008-video/other-useful-protocols-n10-008/
+
+https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn
