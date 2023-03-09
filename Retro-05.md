@@ -6,6 +6,9 @@ A VPN tunnel is a secure, encrypted connection between two devices or networks o
 ## What is a site-to-site VPN?
 A site-to-site VPN is a type of VPN connection that allows two or more networks to be connected securely over the internet. Site-to-site VPNs are commonly used by businesses to connect their branch offices or data centers together.
 
+![image](https://user-images.githubusercontent.com/122793759/224047590-7c175cc3-5e90-4b98-8061-847814826b7a.png)
+
+
 ## What is TCP/IP and what is it used for?
 TCP/IP (Transmission Control Protocol/Internet Protocol) is the communication protocol used on the internet and most local area networks (LANs). It is used to transfer data between devices over a network. TCP ensures that data is transmitted reliably, while IP handles the routing of the data packets to their destination.
 
