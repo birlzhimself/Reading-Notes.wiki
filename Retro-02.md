@@ -13,4 +13,8 @@ There are several port scanning techniques, including Ping, TCP Half Open or SYN
 UDP scans are slower than TCP scans, but there are plenty of exploitable UDP services that attackers can use. 
 Stealth Scanning involves using an X-MAS scan that sends a packet with the FIN, URG, and PUSH flags and expects an RST or no response, just like the FIN scan.
 
-It is possible to detect a port scan using tools like an IDS or netcat. These tools can alert network administrators to potential attacks and allow them to take appropriate measures to protect the network.
+## Links Provided:
+
+[What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques/)
+
+[Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
