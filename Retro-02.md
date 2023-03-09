@@ -15,6 +15,9 @@ Stealth Scanning involves using an X-MAS scan that sends a packet with the FIN, 
 
 ## Common Ports
 
+![image](https://user-images.githubusercontent.com/122793759/224135121-4cfeefe7-81ff-427c-804f-cb1f6e7d7999.png)
+
+
 Port 80 (HTTP): This port is used for HTTP traffic, which is the protocol used for serving web pages over the internet.
 
 Port 443 (HTTPS): This port is used for HTTPS traffic, which is the secure version of HTTP that uses SSL/TLS encryption.
