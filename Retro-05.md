@@ -28,8 +28,10 @@ Remote Access VPNs are typically used by individual users, while Site-to-Site VP
 
 ### Links provided:
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/remote-access-n10-008/
+### Reading
+[What is a Site-to-Site VPN?](https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn)
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/other-useful-protocols-n10-008/
+### Videos
+[Remote Access](https://www.professormesser.com/network-plus/n10-008/n10-008-video/remote-access-n10-008/)
 
-https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn
+[Other Useful Protocols](https://www.professormesser.com/network-plus/n10-008/n10-008-video/other-useful-protocols-n10-008/)
