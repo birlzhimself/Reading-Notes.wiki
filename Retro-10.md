@@ -14,3 +14,6 @@ VPC stands for Virtual Private Cloud, which is a virtual network that is isolate
 
 ## [EC2:](https://pt.wikipedia.org/wiki/Amazon_EC2)
 EC2 stands for Elastic Compute Cloud, which is a service offered by AWS that provides scalable compute capacity in the cloud. EC2 enables businesses to launch virtual machines (known as instances) in the cloud, which can be used to run applications, websites, and more. EC2 instances can be customized to meet specific requirements, such as CPU, memory, and storage capacity. EC2 instances can also be launched in different regions and availability zones, enabling businesses to achieve high availability and fault tolerance.
+
+## Reading
+[What is a Virtual Private Cloud(VPC)](https://www.cloudflare.com/learning/cloud/what-is-a-virtual-private-cloud/)
