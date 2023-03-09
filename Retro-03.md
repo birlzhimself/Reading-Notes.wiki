@@ -20,10 +20,13 @@ Virtual Local Area Networks (VLANs) segment networks virtually, preventing diffe
 
 ### Links Provided:
 
-https://medium.com/@ethicalentrepreneur/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15
+### Reading
+[VirtualBox Network Settings Guide](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
 
-https://www.comptia.org/blog/security-awareness-training-network-segmentation
+[What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/classful-subnetting-n10-008/
+### Videos:
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/vlans-and-trunking-n10-008/
+[Classful Subnetting](https://www.professormesser.com/network-plus/n10-008/n10-008-video/classful-subnetting-n10-008/)
+
+[VLANs and Trunking](https://www.professormesser.com/network-plus/n10-008/n10-008-video/vlans-and-trunking-n10-008/)
