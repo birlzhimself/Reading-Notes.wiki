@@ -13,12 +13,16 @@ Additionally, we learned about [Wireshark](https://www.wireshark.org/), a powerf
 
 Both of these methods allow network troubleshooting and auditing to visualize the flow of communications within the network
 
-## Links provided:
+### Links provided:
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/understanding-the-osi-model-3/
+### Reading
+[Understanding Network Data Delivery: Layers 2 and 3 of the OSI Model](https://www.comptia.org/blog/layers-2-and-3-osi-model)
 
-https://www.professormesser.com/network-plus/n10-008/n10-008-video/data-communication/
-
-https://www.youtube.com/watch?v=aD_yi5VjF78
+[What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 
 
+
+### Videos
+[Understanding the OSI Model](https://www.professormesser.com/network-plus/n10-008/n10-008-video/understanding-the-osi-model-3/)
+[Data Communication](https://www.professormesser.com/network-plus/n10-008/n10-008-video/data-communication/)
+[Packet, routers, and reliability](https://www.youtube.com/watch?v=aD_yi5VjF78)
