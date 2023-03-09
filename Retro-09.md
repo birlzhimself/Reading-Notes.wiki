@@ -1,4 +1,4 @@
-# Class09
+# Class 09
 
 ## What is Traffic Mirroring?
 Traffic Mirroring is a feature that allows you to copy network traffic from one or more sources and send it to a destination for analysis. With Traffic Mirroring, you can capture and monitor network traffic without interrupting the flow of data. This can be useful for a variety of purposes, such as security monitoring, troubleshooting, and performance analysis.
