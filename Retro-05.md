@@ -10,7 +10,6 @@ A site-to-site VPN is a type of VPN connection that allows two or more networks 
 TCP/IP (Transmission Control Protocol/Internet Protocol) is the communication protocol used on the internet and most local area networks (LANs). It is used to transfer data between devices over a network. TCP ensures that data is transmitted reliably, while IP handles the routing of the data packets to their destination.
 
 ## What are some popular reasons for using a VPN?
-There are many reasons why people use VPNs, including:
 
 Securing internet connections on public Wi-Fi
 Accessing geo-restricted content (such as streaming services or websites)
