@@ -17,3 +17,9 @@ SPAN involves configuring a switch to mirror traffic from one or more ports to a
 TAP involves physically tapping into the network to capture traffic. A TAP device sits between two network devices and copies traffic as it passes through. TAP is often used for security and compliance purposes, as it provides an unobtrusive way to monitor traffic and ensure that all data is being captured. However, TAP devices can be expensive and require more setup time than SPAN.
 
 Overall, the choice between SPAN and TAP depends on your specific requirements and budget. Both methods can be effective for capturing network traffic, and it's important to choose the one that best meets your needs.
+
+### Links Provided:
+
+https://www.professormesser.com/network-plus/n10-008/n10-008-video/logs-and-monitoring-n10-008/
+
+https://accedian.com/blog/capture-network-traffic-span-vs-tap/
