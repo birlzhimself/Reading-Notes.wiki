@@ -1,1 +1,1 @@
-Welcome to the Retro-Reading-Notes wiki!
+Welcome to the Reading-Notes wiki!
