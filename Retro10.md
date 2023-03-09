@@ -1,13 +1,13 @@
 # Class 10
 
-## AWS
-###
-## CSP
-A virtual private cloud (VPC) is a secure and isolated private cloud that is hosted within a public cloud infrastructure. VPC customers can run applications, store data, host websites, and perform any other tasks that they could in a traditional private cloud, but the cloud is hosted remotely by a public cloud provider. VPCs combine the scalability and convenience of public cloud computing with the data isolation of private cloud computing.
+## CSP:
+CSP stands for Cloud Service Provider. A cloud service provider is a company that provides cloud computing services, which enable businesses to access on-demand computing resources such as servers, storage, applications, and more, without having to maintain their own infrastructure. Examples of CSPs include Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform, and many more.
 
-In contrast, a public cloud is a shared cloud infrastructure where multiple customers of the cloud vendor access the same infrastructure, but their data is not shared. On the other hand, a private cloud is exclusively offered to one organization, and a VPC is a private cloud within a public cloud where no one else shares the VPC with the VPC customer.
+## AWS:
+AWS stands for Amazon Web Services, which is a subsidiary of Amazon that provides cloud computing services. AWS offers a wide range of services, including compute, storage, database, analytics, machine learning, and more. AWS is one of the most popular cloud service providers and is used by businesses of all sizes, from startups to large enterprises.
 
-A VPC is isolated from the rest of the public cloud using technologies such as subnets, VLANs, and VPNs, which prevent other cloud users from accessing computing resources within the VPC. Some VPC providers offer additional customization features such as NAT and BGP route configuration.
+## VPC:
+VPC stands for Virtual Private Cloud, which is a virtual network that is isolated from other networks in AWS. A VPC enables businesses to create their own private network in the cloud, which can be used to host their own resources such as EC2 instances, databases, and more. A VPC can also be connected to an on-premises network using a VPN, enabling businesses to extend their network into the cloud.
 
-Using a VPC offers several advantages over using a private cloud, including scalability, easy hybrid cloud deployment, better performance, and better security. Cloudflare supports VPCs by providing a single control plane for performance, security, and reliability services such as bot management, DNS, SSL, and DDoS protection, which sit in front of any cloud deployment and block bad traffic while accelerating good traffic.
-## 
+## EC2:
+EC2 stands for Elastic Compute Cloud, which is a service offered by AWS that provides scalable compute capacity in the cloud. EC2 enables businesses to launch virtual machines (known as instances) in the cloud, which can be used to run applications, websites, and more. EC2 instances can be customized to meet specific requirements, such as CPU, memory, and storage capacity. EC2 instances can also be launched in different regions and availability zones, enabling businesses to achieve high availability and fault tolerance.
