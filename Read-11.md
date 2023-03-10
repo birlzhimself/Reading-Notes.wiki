@@ -10,6 +10,14 @@ On the other hand, Windows Server is an operating system designed specifically f
 
 Overall, the main difference between Windows and Windows Server is their intended use. Windows is designed for desktop and laptop computers, while Windows Server is designed for use on servers. Additionally, Windows Server includes features and tools that are not available in the desktop version of Windows, making it better suited for managing and maintaining network infrastructure.
 
+Windows 10 and Windows Server share similar code, but they are optimized for different environments. Windows 10 is designed for use on desktops and laptops, while Windows Server is designed for use on servers. As a result, Windows Server includes features and tools that are specifically tailored to managing and maintaining network infrastructure, such as clustering, load balancing, and virtualization.
+
+Windows Server includes server software that is not available in Windows 10. This software includes features such as Active Directory, Domain Name System (DNS), and Dynamic Host Configuration Protocol (DHCP), which are used for managing user accounts, network resources, and IP addresses.
+
+Windows Server is designed to support higher-end hardware than Windows 10. This includes support for more processors, more memory, and more storage. This allows Windows Server to handle more intensive workloads and support more users or devices on a network.
+
+The cost of Windows Server can vary depending on the specific licensing options and use case. Windows Server licenses are generally more expensive than Windows 10 licenses, but there are different licensing options available, such as per-core or per-user licensing, which can affect the cost. Additionally, the cost of Windows Server may be offset by the increased performance and functionality it provides for managing network infrastructure.
+
 ### Links provided:
 
 ### Reading
