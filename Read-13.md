@@ -19,11 +19,11 @@ I am the Dad so I control everything
 
 ## Links Provided 
 
-### Reading
+### Reading:
 
 [What is Active Directory?](https://www.cyberark.com/what-is/active-directory/)
 
-### Videos
+### Videos:
 
 [DHCP Overview](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dhcp-overview-n10-008/)
 
