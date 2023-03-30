@@ -17,6 +17,12 @@ Objects within a domain can be grouped using organizational units (OUs), which a
 
 I am the Dad so I control everything
 
+## Links Provided 
+
+### Reading
+
+[What is Active Directory?](https://www.cyberark.com/what-is/active-directory/)
+
 ### Videos
 
 [DHCP Overview](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dhcp-overview-n10-008/)
